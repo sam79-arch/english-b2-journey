@@ -1,12 +1,12 @@
 # English Learning Dashboard
 
-Last updated: 2026-12-06
+Last updated: 2026-12-14
 
 ## 📈 Overall Progress
 
 | Metric | Value |
 |---|---|
-| Days completed | Week 50 |
+| Days completed | Week 51 |
 | Sentence files | 22 |
 | Vocabulary learned | ~0 words |
 | Task 1 essays | 0 |
